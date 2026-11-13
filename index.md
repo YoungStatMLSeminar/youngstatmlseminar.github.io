@@ -90,6 +90,21 @@ You can also subscribe to our [Google Calendar](https://calendar.google.com/cale
     </tr>
   </thead>
   <tbody>
+       <tr>
+      <td rowspan="1" style="writing-mode: vertical-rl; padding: 8px; border: 1px solid #ddd; background-color: #f9f9f9; font-weight: bold;"></td>
+      <td style="padding: 8px; border: 1px solid #ddd;">18/11</td>
+      <td style="padding: 8px; border: 1px solid #ddd;">16:00</td>
+      <td style="padding: 8px; border: 1px solid #ddd;">Small Lecture Theatre, Department of Statistics</td>
+         <td style="padding: 8px; border: 1px solid #ddd;">
+        <details>
+          <summary style="cursor: pointer;"><b>Hierarchical Reinforcement Learning: Can Joint Temporal and State Abstraction Enable Sample-Efficient Learning?
+</b></summary>
+          <div style="padding-top: 8px; font-weight: normal; font-size: 0.9em; color: #555;">
+Scaling Reinforcement Learning (RL) requires agents that can both guide their own learning through targeted exploration and efficiently reuse previous experience to master new tasks. In principle, hierarchical RL addresses both challenges through the interaction between action (temporal) and spatial (state) abstraction. Firstly, action abstraction enables agents to explore through temporally extended behaviours, or options, rather than individual primitive actions. For example, a robot that has learned to walk can explore by executing an option such as “move two metres forwards”, rather than applying different torques to individual joints. Temporal abstraction can also facilitate credit assignment by reducing the effective decision horizon: the high-level policy reasons over temporally extended behaviours, while the low-level policy focuses on executing each behaviour. Second, hierarchical RL allows different state abstractions to be learned at different levels of the decision process, enabling the transfer of experience across the state space. For example, a robot can learn to walk from similar experiences across different locations, since walking requires approximately the same movements wherever the agent is. Despite these theoretical advantages, hierarchical RL has yet to deliver the transformative improvements in scalability seen with architectural innovations such as transformers in language modelling or convolutional neural networks in vision. In this talk, I will discuss some of the key challenges of hierarchical RL, including how to learn useful action abstractions and represent different tasks, review recent approaches to addressing these challenges, and explore potential directions for future research, including whether these ideas could be extended to extract information from text.          </div>
+        </details>
+      </td>
+      <td style="padding: 8px; border: 1px solid #ddd;"><a href="https://clarisse-wibault.github.io/clarissewibault/">Clarisse Wibault</a> (BOLD Lab, Department of Engineering)</td>
+    </tr>
      <tr>
       <td rowspan="1" style="writing-mode: vertical-rl; padding: 8px; border: 1px solid #ddd; background-color: #f9f9f9; font-weight: bold;"></td>
       <td style="padding: 8px; border: 1px solid #ddd;">11/11</td>
