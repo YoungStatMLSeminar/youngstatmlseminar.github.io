@@ -68,7 +68,7 @@ permalink: /sponsors/
   <a class="sponsor-link" href="https://www.jumptrading.com" target="_blank" rel="noopener noreferrer">
     <img src="/images/jump.png"
          alt="Jump Trading logo"
-         class="sponsor-logo light"
+         class="sponsor-logo"
          style="max-height:160px;display:block;border:0;outline:0;box-shadow:none;background:transparent;"
          loading="lazy">
   </a>
