@@ -64,12 +64,12 @@ permalink: /sponsors/
   </a>
 </div>
 
-<div class="sponsor">
+<div class="sponsor" style="margin-top:4rem;">
   <a class="sponsor-link" href="https://www.jumptrading.com" target="_blank" rel="noopener noreferrer">
     <img src="/images/jump.png"
          alt="Jump Trading logo"
          class="sponsor-logo light"
-         style="display:block;border:0;outline:0;box-shadow:none;background:transparent;"
+         style="max-height:160px;display:block;border:0;outline:0;box-shadow:none;background:transparent;"
          loading="lazy">
   </a>
 </div>
